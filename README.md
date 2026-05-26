@@ -4,7 +4,7 @@ Starter repo for the Photobucket Mobile Tech Lead coding challenge.
 
 ## What this is
 
-A minimal Expo app with a 4-tab shell, Apollo Client wired to an in-process mock GraphQL server, and ~170 mock photos ready to query. You'll be adding a fifth tab as part of the exercise.
+A minimal Expo app with a single **Library** tab, Apollo Client wired to an in-process mock GraphQL server, and ~170 mock photos ready to query. The Library screen is a stub — building it out is the exercise.
 
 ## Setup
 
@@ -24,23 +24,20 @@ If the bundler complains about package versions, run `npx expo install --check` 
 ```
 src/
 ├── apollo/
-│   ├── client.ts         # Apollo Client + SchemaLink setup
-│   ├── schema.ts         # GraphQL typedefs
-│   ├── resolvers.ts      # Mock resolvers
-│   └── mockData.ts       # ~170 mock photos
+│   ├── client.ts            # Apollo Client + SchemaLink setup
+│   ├── schema.ts            # GraphQL typedefs
+│   ├── resolvers.ts         # Mock resolvers
+│   └── mockData.ts          # ~170 mock photos
 ├── navigation/
-│   └── TabNavigator.tsx  # Bottom tabs
+│   └── TabNavigator.tsx     # Bottom tabs (just Library)
 ├── screens/
-│   ├── HomeScreen.tsx
-│   ├── GroupsScreen.tsx
-│   ├── FinderScreen.tsx
-│   └── SettingsScreen.tsx
+│   └── LibraryScreen.tsx    # Stub — you build this out
 ├── theme/
-│   └── tokens.ts         # Brand tokens
-└── components/           # empty — add whatever you need
+│   └── tokens.ts            # Brand tokens
+└── components/              # empty — add whatever you need
 
-schema.graphql            # Schema in SDL, for reference
-CHALLENGE.md              # Your instructions
+schema.graphql               # Schema in SDL, for reference
+CHALLENGE.md                 # Your instructions
 ```
 
 ## GraphQL schema
@@ -55,7 +52,6 @@ query {
         id
         thumbnailUrl
         capturedAt
-        location { lat lng }
       }
       cursor
     }

@@ -1,11 +1,14 @@
 import { StyleSheet, Text, View } from 'react-native';
 import { tokens } from '../theme/tokens';
 
-export function HomeScreen() {
+
+
+export function LibraryScreen() {
+
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Home</Text>
-      <Text style={styles.body}>Your feed will live here.</Text>
+      <Text style={styles.title}>Library</Text>
+      <Text style={styles.body}>Build the grid here.</Text>
     </View>
   );
 }

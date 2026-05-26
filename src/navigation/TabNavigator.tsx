@@ -1,15 +1,11 @@
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { Text } from 'react-native';
-import { FinderScreen } from '../screens/FinderScreen';
-import { GroupsScreen } from '../screens/GroupsScreen';
-import { HomeScreen } from '../screens/HomeScreen';
-import { SettingsScreen } from '../screens/SettingsScreen';
+import { LibraryScreen } from '../screens/LibraryScreen';
 import { tokens } from '../theme/tokens';
 
 const Tab = createBottomTabNavigator();
 
-// Simple text icons to avoid an icon library dependency.
-// Candidate can swap for a real icon set if they want.
+// Simple text icon to avoid an icon library dependency.
 const tabIcon = (label: string) => ({ color }: { color: string }) =>
   <Text style={{ color, fontSize: 20 }}>{label}</Text>;
 
@@ -28,24 +24,9 @@ export function TabNavigator() {
       }}
     >
       <Tab.Screen
-        name="Home"
-        component={HomeScreen}
-        options={{ tabBarIcon: tabIcon('🏠') }}
-      />
-      <Tab.Screen
-        name="Groups"
-        component={GroupsScreen}
-        options={{ tabBarIcon: tabIcon('👥') }}
-      />
-      <Tab.Screen
-        name="Finder"
-        component={FinderScreen}
-        options={{ tabBarIcon: tabIcon('🔍') }}
-      />
-      <Tab.Screen
-        name="Settings"
-        component={SettingsScreen}
-        options={{ tabBarIcon: tabIcon('⚙️') }}
+        name="Library"
+        component={LibraryScreen}
+        options={{ tabBarIcon: tabIcon('🖼️') }}
       />
     </Tab.Navigator>
   );

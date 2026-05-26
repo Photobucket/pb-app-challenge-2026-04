@@ -6,14 +6,6 @@ export const typeDefs = /* GraphQL */ `
     url: String!
     thumbnailUrl: String!
     capturedAt: DateTime!
-    location: GeoPoint
-    width: Int!
-    height: Int!
-  }
-
-  type GeoPoint {
-    lat: Float!
-    lng: Float!
   }
 
   type PhotoEdge {
